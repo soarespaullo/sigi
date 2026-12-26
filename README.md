@@ -35,6 +35,27 @@ Ele nasceu do desejo de ajudar congregações que não têm condições de adqui
 
 ---
 
+## 📸 Screenshots
+
+<div align="center">
+
+### Dashboard
+<img src="screenshot/dashboard.png" alt="Dashboard do SiGI" width="85%">
+
+<br><br>
+
+| Login | EBD (Escola Bíblica) |
+| :---: | :---: |
+| <img src="screenshot/login.png" alt="Tela de Login" width="100%"> | <img src="screenshot/ebd.png" alt="Módulo EBD" width="100%"> |
+
+| Relatórios | Configurações |
+| :---: | :---: |
+| <img src="screenshot/relatorio.png" alt="Relatórios" width="100%"> | <img src="screenshot/config.png" alt="Configurações" width="100%"> |
+
+</div>
+
+---
+
 ## 🛠️ Tecnologias utilizadas
 - **Backend:** Flask, Flask-SQLAlchemy, Flask-Migrate, Flask-Mail, Flask-WTF  
 - **Banco de Dados:** MySQL (produção) / SQLite (desenvolvimento)  
