@@ -48,9 +48,13 @@ Ele nasceu do desejo de ajudar congregações que não têm condições de adqui
 | :---: | :---: |
 | <img src="screenshot/login.png" alt="Tela de Login" width="100%"> | <img src="screenshot/ebd.png" alt="Módulo EBD" width="100%"> |
 
-| Relatórios | Configurações |
+| Relatórios | Financeiro |
 | :---: | :---: |
-| <img src="screenshot/relatorio.png" alt="Relatórios" width="100%"> | <img src="screenshot/config.png" alt="Configurações" width="100%"> |
+| <img src="screenshot/relatorio.png" alt="Relatórios" width="100%"> | <img src="screenshot/financeiro.png" alt="Módulo Financeiro" width="100%"> |
+
+| Configurações | Caixa |
+| :---: | :---: |
+| <img src="screenshot/config.png" alt="Configurações" width="100%"> | <img src="screenshot/caixa.png" alt="Módulo Caixa" width="100%"> |
 
 </div>
 
